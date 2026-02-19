@@ -5,3 +5,7 @@
        ## Getting Started
           
            Instructions for using these templates will be added soon.
+
+         ## Storage Configuration
+
+ The repository will include templates for setting up cloud storage resources.
